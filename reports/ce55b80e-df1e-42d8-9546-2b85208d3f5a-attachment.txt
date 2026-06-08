@@ -1,0 +1,9 @@
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:23 *****Automation Test Execution Started ********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:26 *****Opened Application URL********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:30 *****maximized Application URL********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:33 *****clicked MyAccount********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:36 *****clicked Login********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:41 *****Entered Email and Password********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:44 *****Account Login Page********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:48 *****Account Login Success********
+[32mINFO    [0m utilities.customlogger:test_002_LoginAccount.py:52 *****Test Execution completed********

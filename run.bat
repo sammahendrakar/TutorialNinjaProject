@@ -1,0 +1,1 @@
+python -m pytest -s -v -m "sanity" --alluredir=./reports -n 2 testCases\ --browser chrome && 'C:\Users\Lenovo\Documents\Project\tools\allure\allure-2.42.0\bin\allure.bat' serve ./reports && allure open reports\allure-html

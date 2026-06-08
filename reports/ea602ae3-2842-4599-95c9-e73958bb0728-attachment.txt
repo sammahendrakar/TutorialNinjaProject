@@ -1,0 +1,7 @@
+[32mINFO    [0m utilities.customlogger:test_001_AccountRegistration.py:20 *****Automation Test Execution Started ********
+[32mINFO    [0m utilities.customlogger:test_001_AccountRegistration.py:23 ******Application Browser is Opened************
+[32mINFO    [0m utilities.customlogger:test_001_AccountRegistration.py:26 *********Application Home Page , Clicking on My Account and Register**********
+[32mINFO    [0m utilities.customlogger:test_001_AccountRegistration.py:31 *************Account Registration is Opened************
+[32mINFO    [0m utilities.customlogger:test_001_AccountRegistration.py:42 ******All the account details added and click continued************
+[32mINFO    [0m utilities.customlogger:test_001_AccountRegistration.py:47 ********Account Regestration succcess**************
+[32mINFO    [0m utilities.customlogger:test_001_AccountRegistration.py:52 ***********All the details added *************

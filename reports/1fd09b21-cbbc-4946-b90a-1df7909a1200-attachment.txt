@@ -1,0 +1,21 @@
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:23 ******Openining Application URL******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:27 ******Application Page Opened******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:29 ******Application Home Page******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:33 ******Entered login page******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:42 ******Enter email******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:46 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:49 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:54 ******Account Login success******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:57 ******Account Logout successfully******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:42 ******Enter email******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:46 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:49 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:63 ******Account Login Failed******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:42 ******Enter email******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:46 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:49 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:63 ******Account Login Failed******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:42 ******Enter email******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:46 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:49 ******Enter password******
+[32mINFO    [0m utilities.customlogger:test_003_LoginAccount_ddt.py:63 ******Account Login Failed******
